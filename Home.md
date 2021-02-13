@@ -7,6 +7,7 @@
 
 ### initial_html_css
 * https://github.com/nuthanc/webdev/tree/initial_html_css
+* Specificity
 * HTML vs HTML5, Copy a website, CSS and selectors
 * Box model, px, em and rem
 
