@@ -1,4 +1,4 @@
-# Branch info
+# Branches info
 
 ### master
 * https://github.com/nuthanc/webdev/tree/master
