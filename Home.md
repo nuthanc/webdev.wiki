@@ -16,6 +16,10 @@
 * Flexbox image portfolio
 * Add transition and transform css
 
+### db_sd
+* https://github.com/nuthanc/webdev/tree/db_sd
+* Database system design
+
 ### robot_friend
 * https://github.com/nuthanc/webdev/tree/robot_friend
 * Awesome robot dance with HTML and css
