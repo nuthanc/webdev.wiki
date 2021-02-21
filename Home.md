@@ -75,3 +75,5 @@
 * Demo: https://aneagoie.github.io/robofriends/
 * React project of Searching for persons with images from robohash.org
 * I used react-bootstrap but the author used tachyons
+* Using this as a kind of master for all other things
+* All the other things as folders
